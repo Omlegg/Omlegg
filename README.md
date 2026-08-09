@@ -1,9 +1,9 @@
 # Hi there 👋
 
-### I am Imran. A Software developer and an aspiring embedded engineer in the future.
-### I am currently studying for UCL Preparatory Certificate, in London.
-### My main tech stack is C#, Next.Js and Postgres. 
-### I will be hopefully pursuing Electrical Engineering in the following year.
+##### I am Imran. A Software developer and an aspiring embedded engineer in the future.
+##### I am currently studying for UCL Preparatory Certificate, in London.
+##### My main tech stack is C#, Next.Js and Postgres. 
+##### I will be hopefully pursuing Electrical Engineering in the following year.
 
 ### Feel free to check out my pinned repositories 
 <!--
